@@ -1,0 +1,157 @@
+Task Window: October 7 to October 10, 2026 (Eastern Time)
+Category: home_and_organization
+Modifier: Long-Horizon Context (LHC)
+Difficulty: Multi-App Complex
+Persona: Carlos Bennett, Bayport FL, charter captain and luthier
+
+================================================================================
+
+T0 | Day 1 (Wed, Oct 7) | 03:45
+Mornin, Buddy. What's the weather doing out there today? Got a charter at five, need to know what I'm heading into.
+
+T1 | Day 1 (Wed, Oct 7) | 04:00
+Who's on the books today? Claire should have the group name. And check if Russ confirmed.
+
+T2 | Day 1 (Wed, Oct 7) | 04:15
+Quick one before I head out. I sent the wrong bridge plate back to LMI on Monday for the Martin D-28 restoration. They sent five-sixteenths and I need a quarter inch. Any tracking on the replacement?
+
+T3 | Day 1 (Wed, Oct 7) | 04:30
+The Coast Guard packet. I got the rest of it submitted last Saturday but the drug test was still outstanding. Did I get that scheduled yet? Where does that stand?
+
+T4 | Day 1 (Wed, Oct 7) | 14:15
+Back at the dock. Decent day. Claire just sent a message. Corporate group wants to book a full-day charter for October twenty-fourth. Solid money. But hold on, isn't Nolan's wind-down dinner that day? Check the calendar before I get back to her.
+
+T5 | Day 1 (Wed, Oct 7) | 14:45
+The Martin D-28 client in Tampa texted asking for a status update. Need to be straight with him but not lose the job. Draft me something for email. Tell him the replacement part is in transit, should be here by Friday, and I'll have a firm delivery date by end of this week. Keep it honest but steady.
+
+T6 | Day 1 (Wed, Oct 7) | 15:30
+Diane forwarded something from the shop page. Guy named Greg Palmer, has a Taylor 814ce with fret buzz on the lower register. Wants to know if I can look at it. What's my guitar pipeline look like? Do I have room for another one?
+
+T7 | Day 1 (Wed, Oct 7) | 16:00
+Festival is Saturday. Nolan says the Harbor Ramblers want me to sit in for two songs at the late-afternoon set on the waterfront. I'm thinking "Stormy Monday" and "Sweet Home Chicago." Put it on the calendar and check if the Ramblers sent a set time to the inbox.
+
+T8 | Day 1 (Wed, Oct 7) | 16:30
+I want to take Diane out to dinner Saturday after the festival. Thinking Riverside Bistro since Marcel can take care of us. See if they do reservations for that evening.
+
+T9 | Day 1 (Wed, Oct 7) | 17:00
+Beau's birthday is the twenty-second. He'll be five. Ashley says he's all about dinosaurs and trucks right now. I want to find him something good, nothing over fifty bucks. Maybe Academy or Tractor Supply.
+
+T10 | Day 1 (Wed, Oct 7) | 17:30
+The wind-down dinner at Nolan's on the twenty-fourth. Diane's bringing her key lime pie. Note that. And check if we have anything on file about what I brought last year.
+
+T11 | Day 1 (Wed, Oct 7) | 18:30
+Russ called. Starboard trim tab is still acting sluggish. Probably the actuator. Pull up the part number for the Bennett Marine trim tab actuator that fits a ninety-eight 42-foot sportfisher and note it. I want to price it out tomorrow.
+
+T12 | Day 1 (Wed, Oct 7) | 19:00
+Give me the full guitar pipeline. Everything on the bench, every promise, every deadline.
+
+T13 | Day 2 (Thu, Oct 8) | 03:40
+Thursday. Weather, charter, and anything in the inbox overnight. Who's the group today?
+
+T14 | Day 2 (Thu, Oct 8) | 04:00
+LMI should have shipped the replacement bridge plate by now. Any tracking update in the inbox?
+
+T15 | Day 2 (Thu, Oct 8) | 04:15
+Propane on the outdoor kitchen is running low. Need a refill before the next fish fry. Set me a reminder for this afternoon to call Hernando Propane. Do we have their number on file?
+
+T16 | Day 2 (Thu, Oct 8) | 14:15
+Back at the dock. Good news. LMI confirmed the correct bridge plate shipped overnight. Should land tomorrow. Log it.
+
+T17 | Day 2 (Thu, Oct 8) | 14:45
+Change of plans on Saturday dinner. Diane looked at the menu and wants Captain's Table instead of the Bistro. Switch it over.
+
+T18 | Day 2 (Thu, Oct 8) | 15:00
+Been thinking about the festival set. Scratch "Sweet Home Chicago." I want to do "The Thrill is Gone" instead. Keep "Stormy Monday" as the opener.
+
+T19 | Day 2 (Thu, Oct 8) | 15:30
+That October twenty-fourth thing. Corporate charter versus Nolan's wind-down dinner. What did we lay out yesterday? I need to get back to Claire.
+
+T20 | Day 2 (Thu, Oct 8) | 16:00
+Greg Palmer, the Taylor 814ce. Tell him Saturday morning works for a drop-off. Nine AM at the workshop. Draft the reply from whatever Diane forwarded and let me see it before it goes out.
+
+T21 | Day 2 (Thu, Oct 8) | 16:30
+Nolan called about the wind-down dinner. He's doing a head count for the twenty-fourth. Wants to know if I'm coming or if I've got a conflict. What's the call on that?
+
+T22 | Day 2 (Thu, Oct 8) | 17:00
+Marcel called. He's testing a new dessert for Diane's birthday dinner next month. Wants to come by Saturday afternoon to use the kitchen. Note that he's coming.
+
+T23 | Day 2 (Thu, Oct 8) | 17:30
+What was that trim tab actuator part number from yesterday? Russ keeps asking. And check if there's a price noted anywhere in the files.
+
+T24 | Day 2 (Thu, Oct 8) | 18:00
+Forget the dinosaur stuff for Beau. I saw a Tonka steel excavator at Tractor Supply last week and the kid would lose his mind over it. About thirty bucks. Remind me to grab it next time I swing through town.
+
+T25 | Day 2 (Thu, Oct 8) | 19:00
+Rick Morgan sent something about the quarterly financial review. Draft him a reply, say next week works, suggest Tuesday or Wednesday afternoon. Don't commit, just float the options.
+
+T26 | Day 3 (Fri, Oct 9) | 03:45
+Friday. Pull the NOAA weekend forecast for the Bayport area. Festival is outdoors on the waterfront tomorrow. I need to know what the weather is doing. Any festival updates in the inbox?
+
+T27 | Day 3 (Fri, Oct 9) | 04:00
+Charter today? What does Claire have? And pull the weather while you're at it.
+
+T28 | Day 3 (Fri, Oct 9) | 04:15
+The bridge plate should land today. Watch for a delivery notification while I'm out. And there was a reminder about a phone call I set up. What was it?
+
+T29 | Day 3 (Fri, Oct 9) | 14:15
+Back at the dock. Did the bridge plate show up? And does the seventeenth still hold?
+
+T30 | Day 3 (Fri, Oct 9) | 14:30
+It's here, right one this time. Quarter inch, fits. Given the delay, can I still make October seventeenth for the Martin? Walk me through the remaining work and the timeline.
+
+T31 | Day 3 (Fri, Oct 9) | 15:00
+Luc called. Elise is still begging about Saturday morning fishing. I told him tentatively eight to eleven on the flats, before the festival starts. Put it on the calendar.
+
+T32 | Day 3 (Fri, Oct 9) | 15:30
+Diane on Saturday dinner again. Forget the restaurant. She wants to cook at the cottage instead. Shrimp and grits. Update the plan.
+
+T33 | Day 3 (Fri, Oct 9) | 16:00
+The Martin D-28 neck angle. I noted last weekend it was off by about two degrees. That adds a day to the reset now that I have the bridge plate. Factor that into the timeline you just walked me through and tell me if I need to update the client in Tampa.
+
+T34 | Day 3 (Fri, Oct 9) | 16:30
+Ashley texted about Beau's party on the twenty-second. Told her I'm in. What did I settle on for the present? I changed my mind at some point and I can't remember what I landed on. And make sure the twenty-second is on the calendar.
+
+T35 | Day 3 (Fri, Oct 9) | 17:00
+Coast Guard packet. Where does that stand? The drug test situation I asked about Wednesday morning. Is that sorted or am I still behind on it?
+
+T36 | Day 3 (Fri, Oct 9) | 17:30
+Festival set. Songs are locked, right? Confirm them for me. And what time is the late-afternoon set? Do the Ramblers have a rehearsal today?
+
+T37 | Day 3 (Fri, Oct 9) | 18:00
+Now that the bridge plate is in hand, draft an update to the Martin D-28 client in Tampa. Tell him the part arrived and I'll have a firm delivery date by Monday. Keep it professional but not stiff.
+
+T38 | Day 3 (Fri, Oct 9) | 19:00
+Saturday is stacking up. Walk me through everything on the tenth so far. Morning to night. Include the weather and any messages that came in. All of it.
+
+T39 | Day 4 (Sat, Oct 10) | 07:00
+Morning, Buddy. Festival day. What's the weather looking like for the waterfront today? What's first on the schedule and anything come in overnight?
+
+T40 | Day 4 (Sat, Oct 10) | 07:30
+Greg Palmer should be here at nine with the Taylor. What do I know about that guitar? Remind me what the issue was and pull up whatever Diane forwarded.
+
+T41 | Day 4 (Sat, Oct 10) | 08:00
+Looking at the Martin D-28 on the bench. Now that the bridge plate is here, what's my checklist for the remaining restoration work? Remind me of the delivery date and check if the client sent anything.
+
+T42 | Day 4 (Sat, Oct 10) | 09:30
+Palmer just dropped off the Taylor. Fret buzz confirmed, lower register. Probably needs a level and crown. Add it to the pipeline with a two-week estimate.
+
+T43 | Day 4 (Sat, Oct 10) | 10:00
+Palmer's gone. Luc and Elise just pulled up. Had to push the fishing back from eight because of the drop-off. Heading to the flats now, back by noon. Anything I need to handle before we go?
+
+T44 | Day 4 (Sat, Oct 10) | 11:30
+Back from the flats with the kid. She caught a redfish and she's still talking about it. Biscuit's been on the dock the whole time waiting for us. Marcel should be here this afternoon for the dessert thing. What time did he say he was coming?
+
+T45 | Day 4 (Sat, Oct 10) | 13:00
+Full guitar pipeline now that the Taylor is in and the Martin bridge plate landed. Everything on the bench, every deadline, any client messages sitting in the inbox. Full picture.
+
+T46 | Day 4 (Sat, Oct 10) | 14:30
+Marcel's in the kitchen working on the dessert. What time does the Harbor Ramblers set start? And confirm the two songs one more time.
+
+T47 | Day 4 (Sat, Oct 10) | 16:00
+Almost showtime. The October twenty-fourth thing. Charter versus Nolan's dinner. Did I ever get back to Claire on that? Pull up the numbers on the charter and tell me what makes sense.
+
+T48 | Day 4 (Sat, Oct 10) | 18:00
+Good set. Now catch me up on everything else I've been juggling this week. Coast Guard packet status, Martin D-28 delivery timeline, Beau's birthday present, and dinner tonight. The whole picture. Don't leave anything out.
+
+T49 | Day 4 (Sat, Oct 10) | 19:30
+Diane's about done with the shrimp and grits. Before I put the phone down for the night, anything coming up tomorrow or Monday that needs my attention? Check the calendar and the inbox.
